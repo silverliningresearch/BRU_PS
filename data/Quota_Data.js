@@ -4520,6 +4520,7 @@ let Flight_To_Quota = `
 
 
 
+
 {"Flight_To": "3O112-CMN", "Dest": "CMN", "Quota": "22", "Quarter": "2026-Q4"},
 {"Flight_To": "3O114-TNG", "Dest": "TNG", "Quota": "42", "Quarter": "2026-Q4"},
 {"Flight_To": "3O116-NDR", "Dest": "NDR", "Quota": "17", "Quarter": "2026-Q4"},
@@ -4528,8 +4529,7 @@ let Flight_To_Quota = `
 {"Flight_To": "3O136-RBA", "Dest": "RBA", "Quota": "17", "Quarter": "2026-Q4"},
 {"Flight_To": "3O148-TNG", "Dest": "TNG", "Quota": "32", "Quarter": "2026-Q4"},
 {"Flight_To": "4D2342-SCQ", "Dest": "SCQ", "Quota": "4", "Quarter": "2026-Q4"},
-{"Flight_To": "4H098-CDG", "Dest": "CDG", "Quota": "32", "Quarter": "2026-Q4"},
-{"Flight_To": "4H098-FIH", "Dest": "FIH", "Quota": "23", "Quarter": "2026-Q4"},
+{"Flight_To": "4H098-FIH", "Dest": "FIH", "Quota": "79", "Quarter": "2026-Q4"},
 {"Flight_To": "A34383-RHO", "Dest": "RHO", "Quota": "3", "Quarter": "2026-Q4"},
 {"Flight_To": "A3489-LCA", "Dest": "LCA", "Quota": "14", "Quarter": "2026-Q4"},
 {"Flight_To": "A3539-SKG", "Dest": "SKG", "Quota": "23", "Quarter": "2026-Q4"},
@@ -4668,7 +4668,7 @@ let Flight_To_Quota = `
 {"Flight_To": "LH1005-FRA", "Dest": "FRA", "Quota": "61", "Quarter": "2026-Q4"},
 {"Flight_To": "LH2283-MUC", "Dest": "MUC", "Quota": "36", "Quarter": "2026-Q4"},
 {"Flight_To": "LO2304-GDN", "Dest": "GDN", "Quota": "19", "Quarter": "2026-Q4"},
-{"Flight_To": "LO232-WAW", "Dest": "WAW", "Quota": "32", "Quarter": "2026-Q4"},
+{"Flight_To": "LO232-WAW", "Dest": "WAW", "Quota": "36", "Quarter": "2026-Q4"},
 {"Flight_To": "LO234-WAW", "Dest": "WAW", "Quota": "54", "Quarter": "2026-Q4"},
 {"Flight_To": "LO236-WAW", "Dest": "WAW", "Quota": "50", "Quarter": "2026-Q4"},
 {"Flight_To": "LO238-WAW", "Dest": "WAW", "Quota": "27", "Quarter": "2026-Q4"},
@@ -4954,7 +4954,7 @@ let Flight_To_Quota = `
 {"Flight_To": "UX1174-MAD", "Dest": "MAD", "Quota": "64", "Quarter": "2026-Q4"},
 {"Flight_To": "V73801-OVD", "Dest": "OVD", "Quota": "13", "Quarter": "2026-Q4"},
 {"Flight_To": "VF066-SAW", "Dest": "SAW", "Quota": "45", "Quarter": "2026-Q4"},
-{"Flight_To": "VF068-SAW", "Dest": "SAW", "Quota": "44", "Quarter": "2026-Q4"},
+{"Flight_To": "VF068-SAW", "Dest": "SAW", "Quota": "47", "Quarter": "2026-Q4"},
 {"Flight_To": "VY1041-BCN", "Dest": "BCN", "Quota": "5", "Quarter": "2026-Q4"},
 {"Flight_To": "VY1077-BCN", "Dest": "BCN", "Quota": "39", "Quarter": "2026-Q4"},
 {"Flight_To": "VY1079-BCN", "Dest": "BCN", "Quota": "34", "Quarter": "2026-Q4"},
@@ -4978,7 +4978,7 @@ let Flight_To_Quota = `
 {"Flight_To": "VY8983-BCN", "Dest": "BCN", "Quota": "11", "Quarter": "2026-Q4"},
 {"Flight_To": "VY8985-BCN", "Dest": "BCN", "Quota": "13", "Quarter": "2026-Q4"},
 {"Flight_To": "VY8987-BCN", "Dest": "BCN", "Quota": "14", "Quarter": "2026-Q4"},
-{"Flight_To": "WB701-KGL", "Dest": "KGL", "Quota": "70", "Quarter": "2026-Q4"},
+{"Flight_To": "WB701-KGL", "Dest": "KGL", "Quota": "83", "Quarter": "2026-Q4"},
 {"Flight_To": "WF1891-BGO", "Dest": "BGO", "Quota": "3", "Quarter": "2026-Q4"},
 {"Flight_To": "XC5015-AYT", "Dest": "AYT", "Quota": "11", "Quarter": "2026-Q4"},
 {"Flight_To": "XC5017-BJV", "Dest": "BJV", "Quota": "3", "Quarter": "2026-Q4"},
@@ -4991,7 +4991,6 @@ let Flight_To_Quota = `
 {"Flight_To": "XR5401-HRG", "Dest": "HRG", "Quota": "3", "Quarter": "2026-Q4"},
 {"Flight_To": "XY642-JED", "Dest": "JED", "Quota": "28", "Quarter": "2026-Q4"},
 {"Flight_To": "XY962-MED", "Dest": "MED", "Quota": "12", "Quarter": "2026-Q4"}
-
 
 ]
      
