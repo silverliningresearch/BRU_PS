@@ -76,7 +76,7 @@ function calculate_distance()
       
             BRU_next_distance = distance(next_airport_lat, BRU_airport_lat, next_airport_long, BRU_airport_long);
             BRU_final_distance = distance(BRU_airport_lat, final_airport_lat, BRU_airport_long, final_airport_long);
-            next_final_distance = distance(next_airport_lat, next_airport_lat, next_airport_long, final_airport_long);
+            next_final_distance = distance(next_airport_lat, final_airport_lat, next_airport_long, final_airport_long);
             
             console.log(" BRU_next_distance: ", BRU_next_distance);  
             console.log(" BRU_final_distance: ", BRU_final_distance);
